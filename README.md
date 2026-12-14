@@ -3,7 +3,9 @@
 # Caio Goia
 ### Data Scientist · Time Series · Machine Learning
 
-BSc in Computer Science · Background in BI · Agribusiness data · Curitiba, Brazil (UTC−3)
+BSc in Computer Science · Background in BI · Agribusiness data · English: upper-intermediate (B2+) · Curitiba, Brazil (UTC−3)
+
+**Open to remote roles:** Data Scientist · Data Analyst · BI Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caio-goia/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:caiogoia123@gmail.com)
@@ -15,7 +17,7 @@ BSc in Computer Science · Background in BI · Agribusiness data · Curitiba, Br
 
 ## About me
 
-- **Data Scientist @ INTECSO**: 6-month forecast of the lab's weekly sample volume. Statistical models, LightGBM and neural networks compared in backtests; for soybean meal, monthly WAPE of 12.7% against 25% for the seasonal naive.
+- **BI Analyst → Data Analyst, Data & AI team @ INTECSO (May–Dec 2026)**: 6-month forecast of the lab's weekly sample volume. Statistical models, LightGBM and neural networks compared in backtests; for soybean meal, monthly WAPE of 12.7% against 25% for the seasonal naive. Model validated and ready for deployment.
 - **Came from BI**: Power BI and Tableau dashboards, SQL/PL-SQL on Oracle and Python pipelines at INTECSO and Coamo.
 - **BSc in Computer Science (UTFPR)**: thesis on deep learning (LSTM, GRU, Mamba) for fault location in transmission lines. Currently in a graduate program in Applied Generative AI.
 - In my projects, the model always has to beat a simple baseline, validated without using future data.
@@ -45,6 +47,11 @@ BSc in Computer Science · Background in BI · Agribusiness data · Curitiba, Br
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
