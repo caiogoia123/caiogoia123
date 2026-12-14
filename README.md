@@ -1,7 +1,7 @@
 <div align="center">
 
 # Caio Goia
-### Data Scientist · Time Series · Machine Learning
+### Data Scientist & Analyst · BI · Machine Learning
 
 BSc in Computer Science · Background in BI · Agribusiness data · English: upper-intermediate (B2+) · Curitiba, Brazil (UTC−3)
 
