@@ -29,7 +29,6 @@ BSc in Computer Science · Background in BI · Agribusiness data · English: upp
 | Project | What it does | Stack |
 |---|---|---|
 | **[Hotel Cancellation Prediction](https://github.com/caiogoia123/hotel-cancellation-prediction)** | Predicts which bookings will be cancelled. Time-based split, leakage audit, and a decision rule based on expected value. | Python · pandas · scikit-learn · LightGBM |
-| **[Crop Insurance Risk](https://github.com/caiogoia123/crop-insurance-risk)** · [API](https://caiogoia.duckdns.org/crop-risk/) | Claim risk on 1.5M Brazilian crop insurance policies with NASA POWER climate data, validated season by season. API in production with monthly retraining. | Python · LightGBM · MLflow · FastAPI · Docker |
 | **[Safra Risk Radar](https://github.com/caiogoia123/safra-risk-radar)** · [live app](https://safra-risk-radar.streamlit.app) | Crop-failure detector for soybean and safrinha corn from weather data, with walk-forward backtest. | dbt · DuckDB · BigQuery · Streamlit |
 | **[Predictability ≠ Profitability](https://github.com/caiogoia123/alpha-validation-lab)** | Tests whether ML predicts Bitcoin. Direction turned out to be noise, and a simple baseline beat the model on volatility. | Python · XGBoost · purged cross-validation |
 
