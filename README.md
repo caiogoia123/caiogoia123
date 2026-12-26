@@ -29,7 +29,8 @@ BSc in Computer Science · Background in BI · Agribusiness data · English: upp
 | Project | What it does | Stack |
 |---|---|---|
 | **[Hotel Cancellation Prediction](https://github.com/caiogoia123/hotel-cancellation-prediction)** | Predicts which bookings will be cancelled. Time-based split, leakage audit, and a decision rule based on expected value. | Python · pandas · scikit-learn · LightGBM |
-| **[Safra Risk Radar](https://github.com/caiogoia123/safra-risk-radar)** · [live app](https://safra-risk-radar.streamlit.app) | Crop-failure detector for soybean and safrinha corn from weather data, with walk-forward backtest. | dbt · DuckDB · BigQuery · Streamlit |
+| **[EuroSAT Classifier](https://github.com/caiogoia123/eurosat-classifier)** | Classifies satellite images into 10 land-use classes with a CNN built from scratch. One change per version, from 85.8% to 93.9% test accuracy. | Python · PyTorch · torchvision |
+| **[Brazil Agri Trade: Top 20](https://github.com/caiogoia123/brazil-agri-trade-top20)** | Report on the top 20 agri products Brazil exports and imports, loaded straight from the Comex Stat API. | Power BI · Power Query · DAX |
 | **[Predictability ≠ Profitability](https://github.com/caiogoia123/alpha-validation-lab)** | Tests whether ML predicts Bitcoin. Direction turned out to be noise, and a simple baseline beat the model on volatility. | Python · XGBoost · purged cross-validation |
 
 ---
